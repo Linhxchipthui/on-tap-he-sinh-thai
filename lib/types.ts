@@ -1,28 +1,87 @@
-export const LETTERS = ["A", "B", "C", "D"] as const;
-export type Letter = (typeof LETTERS)[number];
+export const LETTERS = ["A", "B", "C", "D", "E", "F", "G", "H"] as const;
+export const MIN_OPTIONS = 2;
+export const MAX_OPTIONS = 8;
 
-export type Options = [string, string, string, string];
+export type QuestionType = "single" | "multi" | "match" | "group";
 
-/** Câu hỏi gốc trong ngân hàng câu hỏi. `answer` là chỉ số 0–3 của đáp án đúng. */
-export interface Question {
+export const TYPE_LABELS: Record<QuestionType, string> = {
+  single: "Một đáp án",
+  multi: "Nhiều đáp án",
+  match: "Ghép cặp",
+  group: "Phân nhóm",
+};
+
+interface BaseQuestion {
   id: string;
   question: string;
-  options: Options;
-  answer: number;
   explanation: string;
 }
 
-export type QuizMode = "practice" | "exam";
-
-/** Câu hỏi trong một lượt làm bài (đã xáo trộn đáp án). */
-export interface AttemptQuestion extends Question {
-  sourceId: string;
+/** Trắc nghiệm một đáp án đúng. `answer` là chỉ số đáp án đúng. */
+export interface SingleQuestion extends BaseQuestion {
+  type: "single";
+  options: string[];
+  answer: number;
 }
+
+/** Trắc nghiệm nhiều đáp án đúng. */
+export interface MultiQuestion extends BaseQuestion {
+  type: "multi";
+  options: string[];
+  answers: number[];
+}
+
+export interface MatchPair {
+  left: string;
+  right: string;
+}
+
+/** Ghép cặp 1–1: mỗi vế trái ghép với đúng một vế phải. */
+export interface MatchQuestion extends BaseQuestion {
+  type: "match";
+  pairs: MatchPair[];
+}
+
+export interface Group {
+  name: string;
+  items: string[];
+}
+
+/** Phân nhóm: xếp các mục vào đúng nhóm. */
+export interface GroupQuestion extends BaseQuestion {
+  type: "group";
+  groups: Group[];
+}
+
+export type Question = SingleQuestion | MultiQuestion | MatchQuestion | GroupQuestion;
+
+/* ---------- Câu hỏi trong một lượt làm bài (đã xáo trộn) ---------- */
+
+export type AttemptSingle = SingleQuestion & { sourceId: string };
+export type AttemptMulti = MultiQuestion & { sourceId: string };
+/** `rights`: danh sách vế phải đã xáo trộn để hiển thị. */
+export type AttemptMatch = MatchQuestion & { sourceId: string; rights: string[] };
+/** `pool`: các mục đã xáo trộn, kèm chỉ số nhóm đúng. */
+export type AttemptGroup = GroupQuestion & { sourceId: string; pool: { text: string; group: number }[] };
+export type AttemptQuestion = AttemptSingle | AttemptMulti | AttemptMatch | AttemptGroup;
+
+/**
+ * Câu trả lời:
+ * - single: number | null
+ * - multi: number[]
+ * - match: (number | null)[] — với mỗi vế trái, chỉ số trong `rights`
+ * - group: (number | null)[] — với mỗi mục trong `pool`, chỉ số nhóm
+ */
+export type Answer = number | null | number[] | (number | null)[];
+
+export type QuizMode = "practice" | "exam";
 
 export interface QuizSettings {
   name: string;
   mode: QuizMode;
   durationMin: number;
+  /** Số câu mỗi lượt; bỏ trống = làm tất cả. */
+  questionCount?: number;
   shuffleQuestions: boolean;
   shuffleOptions: boolean;
 }
@@ -30,21 +89,29 @@ export interface QuizSettings {
 export interface QuizSession {
   settings: QuizSettings;
   questions: AttemptQuestion[];
-  /** Đáp án người dùng chọn theo chỉ số câu, null = chưa làm. */
-  answers: (number | null)[];
+  answers: Answer[];
   flags: boolean[];
+  /** Ôn luyện: câu đã bấm kiểm tra (đã hiện đáp án). */
+  checked: boolean[];
+  /** Thời gian (ms) dành cho từng câu. */
+  timeSpent: number[];
   current: number;
   startedAt: number;
   endsAt: number;
   finishedAt: number | null;
 }
 
+export type ResultMark = "c" | "w" | "b";
+
 export interface HistoryEntry {
   id: string;
   name: string;
   mode: QuizMode;
   correct: number;
+  wrong: number;
+  blank: number;
   total: number;
-  durationSec: number;
+  durationMs: number;
+  results: ResultMark[];
   at: number;
 }
