@@ -7,7 +7,7 @@ export const DEFAULT_DURATION_MIN = 30;
 export const DEFAULT_QUESTION_COUNT = 30;
 
 /**
- * Bộ câu hỏi mặc định (data/cau-hoi.json): 347 câu tổng hợp từ file Excel ôn tập
- * và tài liệu PDF — 301 câu một đáp án, 22 nhiều đáp án, 16 ghép cặp, 8 phân nhóm.
+ * Bộ câu hỏi mặc định (data/cau-hoi.json): 396 câu tổng hợp từ file Excel ôn tập
+ * và tài liệu PDF — 301 câu một đáp án, 51 nhiều đáp án, 36 ghép cặp, 8 phân nhóm.
  */
 export const SAMPLE_QUESTIONS = BANK as Question[];

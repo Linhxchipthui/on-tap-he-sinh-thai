@@ -4936,5 +4936,1020 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ds-348",
+  "type": "multi",
+  "question": "Đâu là trọng tâm Văn hóa tổ chức 2026 của Hệ sinh thái? (Chọn 3 đáp án đúng)",
+  "explanation": "Trọng tâm VHTC 2026 của HST gồm: Thúc đẩy AI để nâng cao hiệu quả; Học tập liên tục & phát triển bản thân; Wellbeing & hiệu suất bền vững; Tuân thủ & lãnh đạo trách nhiệm. Truyền thông thương hiệu tuyển dụng không nằm trong danh sách.",
+  "options": [
+   "Thúc đẩy AI để nâng cao hiệu quả",
+   "Đẩy mạnh truyền thông thương hiệu tuyển dụng",
+   "Học tập liên tục & phát triển bản thân",
+   "Wellbeing & hiệu suất bền vững"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-349",
+  "type": "multi",
+  "question": "Hệ sinh thái proptech của One Mount Group gồm những nền tảng nào? (Chọn 3 đáp án đúng)",
+  "explanation": "Ở lĩnh vực bất động sản, One Mount mang đến hệ sinh thái proptech gồm OneHousing, OneTrust và OneHub.",
+  "options": [
+   "OneHousing",
+   "OneAgent",
+   "OneTrust",
+   "OneLand",
+   "OneRent",
+   "OneHub"
+  ],
+  "answers": [
+   0,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "ds-350",
+  "type": "multi",
+  "question": "Tại Giải thưởng Sao Khuê 2026, One Mount được vinh danh với loạt giải pháp công nghệ ứng dụng dữ liệu và AI trong những lĩnh vực nào? (Chọn 2 đáp án đúng)",
+  "explanation": "One Mount ghi dấu ấn tại Sao Khuê 2026 với loạt giải pháp công nghệ trong lĩnh vực bất động sản và y tế số.",
+  "options": [
+   "Giáo dục số",
+   "Bất động sản",
+   "Nông nghiệp công nghệ cao",
+   "Y tế số",
+   "Thương mại điện tử xuyên biên giới"
+  ],
+  "answers": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "ds-351",
+  "type": "multi",
+  "question": "T-Shop – ứng dụng quản lý bán hàng do Techcombank và One Mount Group phát triển cho hộ kinh doanh – giúp số hóa những hoạt động nào? (Chọn 3 đáp án đúng)",
+  "explanation": "T-Shop là ứng dụng quản lý bán hàng toàn diện dành cho hộ kinh doanh; từ quản lý bán hàng, đơn hàng, thanh toán, hóa đơn điện tử đến theo dõi doanh thu và dòng tiền đều được số hóa đồng bộ trên một ứng dụng duy nhất.",
+  "options": [
+   "Tuyển dụng nhân sự, chấm công và tính lương",
+   "Quản lý bán hàng và đơn hàng",
+   "Xuất hóa đơn điện tử",
+   "Quản lý vận chuyển, xuất nhập khẩu hàng hóa liên tỉnh",
+   "Theo dõi doanh thu và dòng tiền"
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-352",
+  "type": "multi",
+  "question": "Những yếu tố nào giúp Techcombank được vinh danh trong Top 10 Net Zero Việt Nam 2026? (Chọn 3 đáp án đúng)",
+  "explanation": "Techcombank được vinh danh Top 10 Doanh nghiệp tiêu biểu về năng lượng và môi trường xanh nhờ nền tảng quản trị ESG vững chắc, chiến lược tài trợ vốn xanh đột phá và cam kết đồng hành hiện thực hóa mục tiêu phát thải ròng bằng 0 vào năm 2050.",
+  "options": [
+   "Mạng lưới chi nhánh lớn",
+   "Nền tảng quản trị ESG vững chắc",
+   "Quy mô tài sản và hiệu quả kinh doanh",
+   "Chiến lược tài trợ vốn xanh mang tính đột phá",
+   "Tốc độ tăng trưởng khách hàng",
+   "Cam kết hướng tới mục tiêu Net Zero"
+  ],
+  "answers": [
+   1,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "ds-353",
+  "type": "multi",
+  "question": "Nhận định nào sau đây đúng về chương trình THE NEXTX by Techcombank? (Chọn 3 đáp án đúng)",
+  "explanation": "THE NEXTX là chương trình chiến lược dài hạn dành riêng cho con em khách hàng Techcombank Private và Priority, giúp thế hệ kế cận phát triển tư duy tài chính, năng lực quản lý tài sản theo lộ trình phù hợp từng độ tuổi; không phải chương trình thu hút khách hàng mở tài khoản lần đầu.",
+  "options": [
+   "Thu hút khách hàng trẻ mở tài khoản thanh toán lần đầu",
+   "Dành riêng cho con em khách hàng Techcombank Private và Priority",
+   "Phát triển tư duy tài chính, năng lực quản lý tài sản cho thế hệ kế cận",
+   "Dành cho sinh viên xuất sắc ngành tài chính, quản trị kinh doanh",
+   "Có lộ trình theo nhóm tuổi, kết hợp kiến thức với trải nghiệm kinh doanh thực tế",
+   "Dành cho các nhà sáng lập trẻ đang điều hành startup"
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-354",
+  "type": "multi",
+  "question": "Masterise Group hợp tác với những thương hiệu quốc tế nào để phát triển bất động sản hàng hiệu? (Chọn 3 đáp án đúng)",
+  "explanation": "Masterise Group hợp tác với Marriott, Ritz-Carlton và ELIE SAAB để phát triển bất động sản hàng hiệu.",
+  "options": [
+   "Marriott",
+   "Hilton",
+   "Ritz-Carlton",
+   "Accor",
+   "ELIE SAAB",
+   "Hyatt"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-355",
+  "type": "multi",
+  "question": "Đâu là các lớp giá trị cộng hưởng được Masterise Group nhấn mạnh tại One Central Saigon? (Chọn 3 đáp án đúng)",
+  "explanation": "Ba lớp giá trị của One Central Saigon gồm hạ tầng kết nối, chuẩn mực vận hành và khả năng định hình lại kỳ vọng về chuẩn sống đô thị; chính sách giá bán không thuộc ba lớp giá trị này.",
+  "options": [
+   "Kết nối hạ tầng nhờ vị trí liền kề Ga Trung tâm Bến Thành",
+   "Chính sách đồng nhất giá bán với các dự án lân cận",
+   "Chuẩn mực vận hành gắn với hợp tác cùng Marriott International",
+   "Định hình lại kỳ vọng của người Việt về chuẩn sống đô thị"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-356",
+  "type": "multi",
+  "question": "Đâu là sản phẩm của Techcom Insurance – công ty bảo hiểm phi nhân thọ thành lập bởi Techcombank? (Chọn 3 đáp án đúng)",
+  "explanation": "Bảo hiểm kỹ thuật, sức khỏe và tài sản là sản phẩm của Techcom Insurance; bảo hiểm hưu trí không phải sản phẩm của công ty.",
+  "options": [
+   "Bảo hiểm kỹ thuật",
+   "Bảo hiểm hưu trí",
+   "Bảo hiểm sức khỏe",
+   "Bảo hiểm tài sản"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-357",
+  "type": "multi",
+  "question": "Kara – AI Meeting note (giới thiệu tại AI Showcase Quý 3) đang cung cấp những tính năng nào? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo AI Showcase Quý 3, Kara cung cấp ghi âm cuộc hội thoại, tạo việc cần làm và đồng bộ sang hệ thống khác; tự động tạo hình ảnh và video không phải tính năng của Kara.",
+  "options": [
+   "Ghi âm cuộc hội thoại",
+   "Tự động tạo hình ảnh và video",
+   "Tạo việc cần làm",
+   "Đồng bộ sang hệ thống khác"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-358",
+  "type": "match",
+  "question": "Ghép mỗi thành phần/cơ chế của nền tảng OneHub với mô tả tương ứng",
+  "explanation": "Synapse Engine là bộ não trung tâm của OneHub kết nối cung – cầu 24/7 với độ chính xác đến 99%; Deal Room (Phòng giao dịch số) chuẩn hóa quy trình giao dịch; kho hàng được khớp nối theo tiêu chuẩn 4 thật; còn “dấu chân số” ghi nhận ai đưa tài sản lên, ai xác thực, ai giới thiệu khách để bảo vệ quyền lợi môi giới.",
+  "pairs": [
+   {
+    "left": "Synapse Engine",
+    "right": "Bộ não trung tâm kết nối cung – cầu 24/7, độ chính xác đến 99%"
+   },
+   {
+    "left": "Deal Room",
+    "right": "Phòng giao dịch số chuẩn hóa quy trình giao dịch giữa các bên"
+   },
+   {
+    "left": "Dữ liệu sạch “4 thật”",
+    "right": "Nhà thật – Giá thật – Người thật – Ảnh thật"
+   },
+   {
+    "left": "“Dấu chân số”",
+    "right": "Ghi nhận công sức người môi giới qua từng bước giao dịch"
+   }
+  ]
+ },
+ {
+  "id": "ds-359",
+  "type": "match",
+  "question": "Ghép mỗi dấu ấn của ISOFH với nội dung tương ứng",
+  "explanation": "ISOFH là đơn vị Healthcare IT đầu tiên tại Việt Nam đạt ISO 27799:2025; SAKURA được vinh danh Dịch vụ số xuất sắc tại Viet Nam I4 Impact Awards 2026; tại Sao Khuê 2026, AI nhận diện vị trí thực tế và IVI HosMap 3D được vinh danh lĩnh vực Công nghệ đột phá – AI; tại sự kiện ký kết ở Cần Thơ, ISOFH là đối tác công nghệ chiến lược trực tiếp triển khai.",
+  "pairs": [
+   {
+    "left": "Chứng chỉ ISO 27799:2025",
+    "right": "Đơn vị Healthcare IT đầu tiên tại Việt Nam đạt chứng chỉ"
+   },
+   {
+    "left": "Viet Nam I4 Impact Awards 2026",
+    "right": "SAKURA được vinh danh “Dịch vụ số xuất sắc”"
+   },
+   {
+    "left": "Giải thưởng Sao Khuê 2026",
+    "right": "02 giải pháp AI vinh danh ở lĩnh vực Công nghệ đột phá – AI"
+   },
+   {
+    "left": "Ký kết giữa BVĐK TP. Cần Thơ và Techcombank (05/05/2026)",
+    "right": "Đối tác công nghệ chiến lược triển khai hệ sinh thái y tế số"
+   }
+  ]
+ },
+ {
+  "id": "ds-360",
+  "type": "match",
+  "question": "Ghép mỗi thỏa thuận hợp tác với nội dung hợp tác tương ứng",
+  "explanation": "MDP ký MOU với NAPAS để nghiên cứu, triển khai mô hình kết nối hai hệ thống chuyển mạch và với RAR để tích hợp dịch vụ tài chính, thanh toán không dùng tiền mặt lên VNeID; One Mount ký MOU với RAR về xác thực điện tử qua VNeID trên OneU và đồng hành cùng Trung tâm Đổi mới sáng tạo Hà Nội trong lĩnh vực dữ liệu và hạ tầng số.",
+  "pairs": [
+   {
+    "left": "MDP – NAPAS",
+    "right": "Nghiên cứu mô hình kết nối giữa hai hệ thống chuyển mạch"
+   },
+   {
+    "left": "MDP – Trung tâm RAR (C06)",
+    "right": "Tích hợp dịch vụ tài chính, thanh toán không tiền mặt lên VNeID"
+   },
+   {
+    "left": "One Mount – Trung tâm RAR (C06)",
+    "right": "Xác thực điện tử qua VNeID trên ứng dụng OneU"
+   },
+   {
+    "left": "One Mount – Trung tâm Đổi mới sáng tạo Hà Nội",
+    "right": "Hợp tác trong lĩnh vực dữ liệu và hạ tầng số cho Thủ đô"
+   }
+  ]
+ },
+ {
+  "id": "ds-361",
+  "type": "match",
+  "question": "Ghép mỗi đơn vị trong Hệ sinh thái với định vị/lĩnh vực tương ứng",
+  "explanation": "TCBS được định vị theo hướng Wealthtech; Techcom Life là công ty bảo hiểm nhân thọ mà One Mount nhận chuyển nhượng 10% vốn từ Vingroup (7/2026); One Mount đóng vai trò Innovation Hub; tầm nhìn MDP là hạ tầng chuyển mạch lõi và thanh toán số thế hệ 4; iSofH phục vụ quản lý bệnh viện và y tế số.",
+  "pairs": [
+   {
+    "left": "TCBS (Techcom Securities)",
+    "right": "Định vị theo hướng “Wealthtech”"
+   },
+   {
+    "left": "Techcom Life",
+    "right": "Bảo hiểm nhân thọ (One Mount nắm 10% vốn từ 7/2026)"
+   },
+   {
+    "left": "One Mount Group",
+    "right": "“Innovation Hub” – trung tâm công nghệ và đổi mới sáng tạo"
+   },
+   {
+    "left": "MDP",
+    "right": "Hạ tầng chuyển mạch lõi và thanh toán số thế hệ 4"
+   },
+   {
+    "left": "iSofH",
+    "right": "Quản lý bệnh viện và hệ sinh thái y tế số"
+   }
+  ]
+ },
+ {
+  "id": "ds-362",
+  "type": "match",
+  "question": "Ghép mỗi nền tảng/đơn vị với con số quy mô tương ứng",
+  "explanation": "OneHousing xây dựng kho dữ liệu hơn 6 triệu BĐS được xác thực; IVIE – Bác sĩ ơi kết nối hơn 3.700 bác sĩ và chuyên gia y tế; ISOFH hợp tác với hơn 50 cơ sở y tế tuyến Trung ương, tuyến Tỉnh; Bản đồ Khám phá Việt Nam rực rỡ giúp điểm kinh doanh tiếp cận hơn 25 triệu khách hàng.",
+  "pairs": [
+   {
+    "left": "Kho dữ liệu OneHousing (giữa năm 2026)",
+    "right": "Hơn 6 triệu bất động sản được xác thực"
+   },
+   {
+    "left": "IVIE – Bác sĩ ơi",
+    "right": "Kết nối hơn 3.700 bác sĩ và chuyên gia y tế"
+   },
+   {
+    "left": "ISOFH",
+    "right": "Hợp tác với hơn 50 cơ sở y tế tuyến Trung ương, tuyến Tỉnh"
+   },
+   {
+    "left": "Bản đồ Khám phá Việt Nam rực rỡ (OneU)",
+    "right": "Giúp điểm kinh doanh tiếp cận hơn 25 triệu khách hàng"
+   }
+  ]
+ },
+ {
+  "id": "ds-363",
+  "type": "match",
+  "question": "Ghép mỗi dự án/đơn vị của Masterise với đặc điểm tương ứng",
+  "explanation": "Grand Marina, Saigon chắt lọc dấu ấn lịch sử Ba Son thành không gian sống đương đại; LUMIÈRE Boulevard thuộc Vinhomes Grand Park; Masterise Property Management cung cấp giải pháp xuyên suốt từ phát triển, bàn giao, vận hành đến dịch vụ sau bán hàng; việc bàn giao BĐS hàng hiệu được đại diện thương hiệu quản lý (như Marriott) kiểm duyệt.",
+  "pairs": [
+   {
+    "left": "Grand Marina, Saigon",
+    "right": "Tiếp nối ký ức ụ tàu Ba Son trong không gian sống đương đại"
+   },
+   {
+    "left": "LUMIÈRE Boulevard",
+    "right": "Nằm trong đại đô thị Vinhomes Grand Park"
+   },
+   {
+    "left": "Masterise Property Management",
+    "right": "Hoàn thiện chuỗi phát triển – bàn giao – vận hành – hậu mãi"
+   },
+   {
+    "left": "BĐS hàng hiệu (ví dụ thương hiệu Marriott)",
+    "right": "Bàn giao do đại diện thương hiệu quốc tế kiểm duyệt cuối cùng"
+   }
+  ]
+ },
+ {
+  "id": "ds-364",
+  "type": "multi",
+  "question": "Đâu là nhóm chức năng chính của Cảng HKQT Gia Bình (GBIA) được nêu trong thông báo tuyển dụng? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo thông báo, 03 nhóm chức năng chính của GBIA là Xây dựng và Phát triển hạ tầng; Thương mại & Dịch vụ khách hàng; Vận hành sân bay. Không có nhóm Tài chính & Đầu tư hàng không.",
+  "options": [
+   "Xây dựng và Phát triển hạ tầng",
+   "Tài chính & Đầu tư hàng không",
+   "Vận hành sân bay",
+   "Thương mại & Dịch vụ khách hàng"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-365",
+  "type": "multi",
+  "question": "Đâu là giá trị chiến lược của hệ thống chuyển mạch NexNow được nêu trong thông báo? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo thông báo, ba giá trị chiến lược của NexNow là: độ tin cậy vượt trội; luân chuyển thông suốt & an toàn; tăng cường an ninh tài chính quốc gia. Miễn phí giao dịch không được đề cập.",
+  "options": [
+   "Miễn phí giao dịch cho người dùng cuối",
+   "Độ tin cậy vượt trội",
+   "Luân chuyển thông suốt và an toàn",
+   "Tăng cường an ninh tài chính quốc gia"
+  ],
+  "answers": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-366",
+  "type": "multi",
+  "question": "Những định chế tài chính nào đã tham gia tiên phong trong giao dịch chính thức đầu tiên trên hệ thống chuyển mạch NexNow? (Chọn 2 đáp án đúng)",
+  "explanation": "Theo thông báo, giao dịch đầu tiên trên NexNow ghi nhận sự tham gia tiên phong của hai định chế tài chính Techcombank và VPBank.",
+  "options": [
+   "Vietcombank",
+   "Techcombank",
+   "MB Bank",
+   "VPBank",
+   "BIDV"
+  ],
+  "answers": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "ds-367",
+  "type": "multi",
+  "question": "HackAIthon Batch 2 tìm kiếm các giải pháp AI đột phá xoay quanh những chủ đề nào? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo thông báo, HackAIthon Batch 2 trở lại với tinh thần \"Build AI. Ship Real\" và 3 chủ đề: New Product, Customer Experience, Flagship end-to-end.",
+  "options": [
+   "New Product",
+   "Data Platform",
+   "Customer Experience",
+   "AI Agent",
+   "Flagship end-to-end",
+   "Risk Management"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-368",
+  "type": "multi",
+  "question": "One Mount đặc biệt chú trọng chuyển đổi số những lĩnh vực trọng yếu nào của Hà Nội? (Chọn 3 đáp án đúng)",
+  "explanation": "One Mount sẵn sàng đồng hành trong các lĩnh vực thế mạnh về công nghệ, dữ liệu và AI, đặc biệt là chuyển đổi số các lĩnh vực trọng yếu của Hà Nội như y tế, bất động sản, bảo hiểm và công chứng số.",
+  "options": [
+   "Y tế",
+   "Giáo dục",
+   "Công chứng số",
+   "Thể thao",
+   "Bảo hiểm",
+   "Năng lượng"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-369",
+  "type": "multi",
+  "question": "Hệ tiện ích tái tạo năng lượng của LUMIÈRE Series (theo trụ cột cân bằng thân – tâm – trí) gồm những tiện ích nào? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo bản tin, hệ tiện ích tái tạo năng lượng của LUMIÈRE Series gồm hồ bơi điện phân muối, khu vực spa, vườn thư giãn và lối đi dạo xanh.",
+  "options": [
+   "Hồ bơi điện phân muối",
+   "Sân golf 18 lỗ trong nội khu",
+   "Khu vực spa",
+   "Bến du thuyền riêng cho cư dân",
+   "Vườn thư giãn",
+   "Rạp chiếu phim riêng tại tầng thượng"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-370",
+  "type": "multi",
+  "question": "Những thông tin nào sau đây về Routes World 2026 – dấu mốc quốc tế đầu tiên của GBIA – là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo thông báo, Routes World 2026 diễn ra tại Frankfurt, Đức từ 21–23/10/2026, dự kiến quy tụ hơn 230 hãng hàng không và đại diện từ hơn 110 quốc gia; GBIA dự kiến có hơn 30 cuộc gặp cùng các hãng hàng không và đối tác quốc tế.",
+  "options": [
+   "Diễn ra tại Paris, Pháp, từ 21–23/10/2026",
+   "Diễn ra tại Frankfurt, Đức, từ 21–23/10/2026",
+   "Dự kiến quy tụ hơn 230 hãng hàng không, hơn 110 quốc gia",
+   "Dự kiến quy tụ hơn 150 hãng hàng không, hơn 80 quốc gia",
+   "GBIA dự kiến có hơn 30 cuộc gặp với hãng bay, đối tác quốc tế",
+   "GBIA dự kiến có hơn 100 cuộc gặp với hãng bay, đối tác quốc tế"
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-371",
+  "type": "multi",
+  "question": "Trong Quý 3/2026, Hành trình Văn hóa HST lan tỏa với những hoạt động trọng tâm nào? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo thông báo HTVH, Quý 3/2026 tập trung vào 3 hoạt động trọng tâm: Master Sharing, Leader in Action và AI Showcase.",
+  "options": [
+   "HackAIthon",
+   "Master Sharing",
+   "CEO Awards",
+   "Leader in Action",
+   "AI Champion",
+   "AI Showcase"
+  ],
+  "answers": [
+   1,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "ds-372",
+  "type": "multi",
+  "question": "Khóa học nào nằm trong danh sách Khóa học Tuân thủ (bắt buộc) ở các cột mốc tháng 5 của Hành trình Văn hóa 2026? (Chọn 3 đáp án đúng)",
+  "explanation": "Theo thông báo, Khóa học Tuân thủ bắt buộc gồm: Quản lý rủi ro hoạt động (cơ bản), Quy định về chốt chặn chất lượng và Nguyên tắc và tiêu chuẩn Công nghệ.",
+  "options": [
+   "Quản lý rủi ro hoạt động (cơ bản)",
+   "Phòng chống rửa tiền và tài trợ khủng bố",
+   "Quy định về chốt chặn chất lượng",
+   "Nguyên tắc và tiêu chuẩn Công nghệ"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ds-373",
+  "type": "match",
+  "question": "Ghép mỗi chương trình với thông điệp/chủ đề tương ứng",
+  "explanation": "HackAIthon 2026 mang tinh thần \"Build AI. Ship Real\"; AI Thực Chiến mùa 2 mang thông điệp \"Dẫn lối trí tuệ Việt - Vươn tầm kỷ nguyên AI\"; Master Sharing HST \"Không có đỉnh quá cao\" là buổi giao lưu cùng GS. Phan Văn Trường.",
+  "pairs": [
+   {
+    "left": "OM HackAIthon 2026",
+    "right": "Build AI. Ship Real"
+   },
+   {
+    "left": "AI Thực Chiến mùa 2",
+    "right": "Dẫn lối trí tuệ Việt - Vươn tầm kỷ nguyên AI"
+   },
+   {
+    "left": "Master Sharing HST cùng GS. Phan Văn Trường (Q4/2026)",
+    "right": "Không có đỉnh quá cao"
+   }
+  ]
+ },
+ {
+  "id": "ds-374",
+  "type": "match",
+  "question": "Ghép mỗi đơn vị/đội ngũ với vai trò tương ứng",
+  "explanation": "ISOFHCARE vận hành IVIE – Bác Sĩ Ơi; OMAI khởi động Builder Thực Chiến; NexNow do đội ngũ kỹ sư One Mount phát triển; Mellow Six tuyển chọn các hương vị Việt tại gian hàng GBIA; Công ty CP Kỹ thuật Công nghệ Phương Đông phối hợp thực hiện VNeCare.",
+  "pairs": [
+   {
+    "left": "Công ty TNHH MTV ISOFHCARE",
+    "right": "Vận hành ứng dụng IVIE – Bác Sĩ Ơi"
+   },
+   {
+    "left": "OMAI",
+    "right": "Khởi động chương trình Builder Thực Chiến & AI Co-Building Lab"
+   },
+   {
+    "left": "Đội ngũ kỹ sư One Mount",
+    "right": "Phát triển hệ thống chuyển mạch tài chính cốt lõi NexNow"
+   },
+   {
+    "left": "Mellow Six",
+    "right": "Tuyển chọn hương vị Việt tại gian hàng GBIA ở Routes World 2026"
+   },
+   {
+    "left": "Công ty CP Kỹ thuật Công nghệ Phương Đông",
+    "right": "Phối hợp thực hiện Cổng đặt lịch khám VNeCare"
+   }
+  ]
+ },
+ {
+  "id": "ds-375",
+  "type": "match",
+  "question": "Ghép mỗi tổ chức với số Liên quân tham gia Hành trình Văn hóa 2026",
+  "explanation": "Theo thông báo, năm 2026 One Mount chính thức có 3 Liên quân tham gia hành trình, bên cạnh 16 Liên quân Techcombank và 2 Liên quân Masterise.",
+  "pairs": [
+   {
+    "left": "One Mount",
+    "right": "3 Liên quân"
+   },
+   {
+    "left": "Techcombank",
+    "right": "16 Liên quân"
+   },
+   {
+    "left": "Masterise",
+    "right": "2 Liên quân"
+   }
+  ]
+ },
+ {
+  "id": "ds-376",
+  "type": "match",
+  "question": "Ghép mỗi đối tượng với ngưỡng bị xác định là vi phạm tuân thủ nghiêm trọng (Danh mục 2026)",
+  "explanation": "Với KA/SA/Telesales: sai lệch thông tin GT mới > 5% hoặc thiếu thông tin > 10%; với NVKD OMRE: thiếu/sai sót ≥ 20% dữ liệu khách hàng (tối thiểu 10 bản ghi) sau khi ký HĐ Môi giới; với bộ phận Công nghệ: chậm xử lý lỗ hổng bảo mật nghiêm trọng quá 30 ngày so với SLA (trừ khi được Lãnh đạo có thẩm quyền phê duyệt).",
+  "pairs": [
+   {
+    "left": "Nhân sự KA/SA/Telesales",
+    "right": "Sai lệch thông tin GT mới > 5% hoặc thiếu thông tin > 10%"
+   },
+   {
+    "left": "NVKD OMRE",
+    "right": "Thiếu/sai ≥ 20% dữ liệu KH (tối thiểu 10 bản ghi) sau ký HĐ Môi giới"
+   },
+   {
+    "left": "Bộ phận Công nghệ",
+    "right": "Chậm xử lý lỗ hổng bảo mật nghiêm trọng quá 30 ngày so với SLA"
+   }
+  ]
+ },
+ {
+  "id": "ds-377",
+  "type": "match",
+  "question": "Ghép mỗi thông tin về chương trình \"AI Thực Chiến\" với nội dung tương ứng",
+  "explanation": "Mùa đầu tiên thu hút gần 400 đội thi từ 9 quốc gia; đội thắng mùa 2 nhận học bổng lên đến 1 triệu USD; cuộc thi 2026 gồm 4 vòng Sơ loại, Chung khảo, Bán kết, Chung kết; mùa giải thúc đẩy ứng dụng AI vào lĩnh vực trọng điểm theo Nghị quyết 57-NQ/TW.",
+  "pairs": [
+   {
+    "left": "Quy mô mùa đầu tiên",
+    "right": "Gần 400 đội thi từ 9 quốc gia"
+   },
+   {
+    "left": "Giải thưởng \"Điều kỳ diệu\" mùa 2",
+    "right": "Học bổng lên đến 1 triệu USD"
+   },
+   {
+    "left": "Các vòng đấu năm 2026",
+    "right": "Sơ loại, Chung khảo, Bán kết, Chung kết"
+   },
+   {
+    "left": "Văn bản định hướng lĩnh vực ứng dụng AI",
+    "right": "Nghị quyết 57-NQ/TW của Bộ Chính trị"
+   }
+  ]
+ },
+ {
+  "id": "ds-378",
+  "type": "match",
+  "question": "Ghép mỗi cấu phần của chương trình Builder Thực Chiến với nội dung tương ứng",
+  "explanation": "Chương trình trang bị Mindset + Skillset + Toolset; Giai đoạn 0 trang bị tư duy, kỹ năng qua khóa học chuẩn hóa trong Learning Catalogue; Workshop 07/10 có 20 học viên đại diện 8 đơn vị và 8 use case được build; AI Co-Building Lab (08/10–30/11) tổ chức Mini Workshop theo Khối, đồng hành 1:1 giữa Mentor & Builder.",
+  "pairs": [
+   {
+    "left": "Bộ ba năng lực trang bị cho CBNV",
+    "right": "Mindset + Skillset + Toolset"
+   },
+   {
+    "left": "Giai đoạn 0 – Chuẩn bị nền tảng",
+    "right": "Học các khóa học chuẩn hóa trong Learning Catalogue"
+   },
+   {
+    "left": "Workshop khởi động ngày 07/10",
+    "right": "20 học viên, 8 đơn vị, 8 use case được build thành công"
+   },
+   {
+    "left": "Chuỗi AI Co-Building Lab (08/10 – 30/11)",
+    "right": "Mini Workshop theo Khối, đồng hành 1:1 Mentor – Builder"
+   }
+  ]
+ },
+ {
+  "id": "ds-379",
+  "type": "match",
+  "question": "Ghép mỗi mốc trong lịch trình dự kiến của HackAIthon 2026 với thời gian tương ứng",
+  "explanation": "Theo thông báo, lịch trình HackAIthon 2026: mở cổng 09/06, đóng cổng 15/06, công bố kết quả Sơ loại 25/06 và Hack Day & Demo Day ngày 03-04/07.",
+  "pairs": [
+   {
+    "left": "Mở cổng đăng ký",
+    "right": "09/06"
+   },
+   {
+    "left": "Đóng cổng đăng ký",
+    "right": "15/06"
+   },
+   {
+    "left": "Công bố kết quả Sơ loại",
+    "right": "25/06"
+   },
+   {
+    "left": "Hack Day & Demo Day",
+    "right": "03-04/07"
+   }
+  ]
+ },
+ {
+  "id": "ds-380",
+  "type": "match",
+  "question": "Ghép mỗi đơn vị với thế mạnh/vai trò tương ứng được nêu trong thông báo",
+  "explanation": "IVI Group là đơn vị tiên phong HealthTech với nền tảng AI, IoMT và dữ liệu lớn; Sao Mộc tạo năng lực định giá từ dữ liệu thị trường, công nghệ AI và chuyên môn thẩm định; Masterise Group đóng góp nguồn lực, kinh nghiệm về bất động sản, phát triển hạ tầng; One Mount đóng vai trò trung tâm công nghệ và đổi mới sáng tạo của hệ sinh thái.",
+  "pairs": [
+   {
+    "left": "IVI Group",
+    "right": "Tiên phong HealthTech, nền tảng AI, IoMT và dữ liệu lớn"
+   },
+   {
+    "left": "Sao Mộc",
+    "right": "Định giá kết hợp dữ liệu thị trường, AI và chuyên môn thẩm định"
+   },
+   {
+    "left": "Masterise Group (hợp tác với Học viện KT&CN an ninh)",
+    "right": "Nguồn lực, kinh nghiệm về bất động sản, phát triển hạ tầng"
+   },
+   {
+    "left": "One Mount",
+    "right": "Trung tâm công nghệ và đổi mới sáng tạo của hệ sinh thái"
+   }
+  ]
+ },
+ {
+  "id": "ds-381",
+  "type": "multi",
+  "question": "Theo các lưu ý về văn hóa làm việc tại văn phòng One Mount, những quy định nào sau đây là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "Giờ làm việc là 9h00 – 18h00, không bao gồm nghỉ trưa; các khu vực chức năng như phòng Yoga, phòng thể chất, bàn bóng bàn chỉ dùng ngoài giờ làm việc hoặc giờ nghỉ trưa; không hút thuốc lá, kể cả thuốc lá điện tử, trong văn phòng. Mỗi CBNV nghỉ trưa 01 giờ theo ca.",
+  "options": [
+   "Giờ làm việc 9h00 – 18h00, không bao gồm giờ nghỉ trưa",
+   "Mỗi CBNV được nghỉ trưa 02 giờ",
+   "Phòng Yoga, phòng thể chất chỉ dùng ngoài giờ làm việc hoặc giờ nghỉ trưa",
+   "Được hút thuốc tại khu vực collaboration ngoài giờ làm việc",
+   "Không hút thuốc lá, kể cả thuốc lá điện tử, trong khu vực văn phòng",
+   "Phòng Yoga được dùng trong giờ làm việc khi quản lý trực tiếp đồng ý"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-382",
+  "type": "multi",
+  "question": "Những thông tin nào sau đây về chương trình The Inspirers Day 2026 là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "The Inspirers Day là chương trình thường niên để tri ân những người truyền cảm hứng và vun đắp văn hóa học tập; ở hoạt động Trao tri ân, cái tên nhận nhiều tri ân nhất tỏa sáng trên Bảng Tri Ân; Chặng 3 là Offsite đặc biệt cho các Inspirers tiêu biểu toàn Hệ sinh thái. Quà Góc nhỏ ươm mầm dành cho 25 Inspirers được cảm ơn nhiều nhất và 25 CBNV may mắn.",
+  "options": [
+   "Mục đích: vinh danh các đơn vị đạt doanh số cao nhất năm",
+   "Mục đích: tri ân những người truyền cảm hứng, vun đắp văn hóa học tập",
+   "Người nhận nhiều tri ân nhất được thăng chức ngay trong năm",
+   "Người nhận nhiều tri ân nhất có tên tỏa sáng trên Bảng Tri Ân",
+   "Chặng 3 là chương trình Offsite dành cho các Inspirers tiêu biểu toàn HST",
+   "Quà \"Góc nhỏ ươm mầm\" dành cho 50 CBNV tham gia sớm nhất"
+  ],
+  "answers": [
+   1,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "ds-383",
+  "type": "multi",
+  "question": "Những nhận định nào sau đây về Hệ thống Quản trị Master Data (MDM) là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "MDM được xây dựng nhằm tập trung, chuẩn hóa và quản trị dữ liệu cốt lõi của Tập đoàn trên một nền tảng thống nhất, là những bước đầu tiên xây dựng Single Source of Truth; phạm vi Dữ liệu Dự án gồm chuẩn hóa danh mục Nhà cung cấp, Đối tác, Vật tư và BOQ.",
+  "options": [
+   "Tập trung, chuẩn hóa, quản trị dữ liệu cốt lõi trên một nền tảng thống nhất",
+   "Được xây dựng để thay thế hoàn toàn ERP SAP S/4HANA của Tập đoàn",
+   "Những bước đầu tiên của hành trình xây dựng Single Source of Truth",
+   "Những bước đầu tiên của hành trình xây dựng Zero Trust Architecture",
+   "Dữ liệu Dự án gồm chuẩn hóa danh mục Nhà cung cấp, Đối tác, Vật tư, BOQ",
+   "Dữ liệu Dự án gồm phân quyền & ủy quyền cho các cấp quản lý"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-384",
+  "type": "multi",
+  "question": "Những thông tin nào sau đây về Hệ thống Quản trị Xây dựng MCM & ACC là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "MCM & ACC triển khai cho toàn bộ các dự án của Masterise Group; MCM tích hợp Smartsheet theo dõi kế hoạch, tiến độ; tính năng CDE quản lý hồ sơ theo cấu trúc thống nhất, kiểm soát phiên bản, lịch sử thay đổi và phân quyền truy cập.",
+  "options": [
+   "Phạm vi triển khai: thí điểm tại một dự án cao tầng ở Hà Nội",
+   "Phạm vi triển khai: toàn bộ các dự án của Masterise Group",
+   "MCM tích hợp Primavera để theo dõi kế hoạch, tiến độ",
+   "MCM tích hợp Smartsheet để theo dõi kế hoạch, tiến độ công việc",
+   "CDE hỗ trợ kiểm soát phiên bản, lịch sử thay đổi và phân quyền truy cập",
+   "CDE dùng để lập kế hoạch dòng tiền và thanh toán cho nhà thầu"
+  ],
+  "answers": [
+   1,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "ds-385",
+  "type": "multi",
+  "question": "Những nhận định nào sau đây về New Sales Platform (NSP) là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "NSP thay thế cách làm rời rạc bằng một nền tảng số tập trung, xuyên suốt từ kinh doanh đến vận hành; tại Ocean Park CT6, NSP số hóa setup mở bán, đặt cọc, ráp căn; trong luồng NSP × CLMS, dữ liệu giao dịch tự động chuyển sang CLMS, hạn chế nhập liệu lặp lại.",
+  "options": [
+   "Thay thế toàn bộ đội ngũ môi giới bằng hệ thống bán hàng tự động",
+   "Thay cách làm rời rạc bằng nền tảng số tập trung, từ kinh doanh đến vận hành",
+   "Tại Ocean Park CT6, số hóa setup mở bán, đặt cọc, ráp căn",
+   "Tại Ocean Park CT6, số hóa mua sắm vật tư, đấu thầu, nghiệm thu",
+   "Dữ liệu giao dịch trên NSP tự động chuyển sang CLMS để hình thành hồ sơ hợp đồng",
+   "Dữ liệu giao dịch được xuất Excel để nhân viên nhập lại vào CLMS"
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-386",
+  "type": "multi",
+  "question": "Về bộ giải pháp NSP × CLMS × MDM go-live tháng 10/2026, những nhận định nào là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "CLMS là nền tảng quản lý tập trung cho hợp đồng mua (soạn thảo, phê duyệt, ký kết, lưu trữ); từ 12/10/2026 MDM chính thức là nền tảng quản lý dữ liệu dự án tập trung; nghiệp vụ lưu trữ và đóng dấu hồ sơ của Kiểm soát tài liệu với phát sinh mới thực hiện trên MDM và CLMS.",
+  "options": [
+   "CLMS là nền tảng quản lý tập trung cho hợp đồng lao động của CBNV",
+   "CLMS cũng quản lý tập trung hợp đồng mua: soạn thảo, phê duyệt, ký kết, lưu trữ",
+   "Từ 12/10/2026, MDM là nền tảng quản lý dữ liệu dự án tập trung",
+   "Từ 12/10/2026, MDM là nền tảng quản lý hợp đồng bán tập trung",
+   "Lưu trữ, đóng dấu hồ sơ phát sinh mới thực hiện trên ACC và Smartsheet",
+   "Lưu trữ, đóng dấu hồ sơ phát sinh mới thực hiện trên MDM và CLMS"
+  ],
+  "answers": [
+   1,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "ds-387",
+  "type": "multi",
+  "question": "Những thông tin nào sau đây về Asia Telemedicine Summit 2026 (ATS 2026) là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "IVI Group tham gia ATS 2026 với vai trò Nhà tài trợ Kim cương; sự kiện do Bệnh viện Đại học Y Hà Nội chủ trì phối hợp với Hiệp hội Y tế từ xa Châu Á tổ chức; bà Tạ Thị Vân Anh – Chủ tịch IVI Group – được bổ nhiệm Phó Chủ tịch Hiệp hội Y tế từ xa châu Á.",
+  "options": [
+   "IVI Group tham gia với vai trò Nhà tài trợ Kim cương",
+   "IVI Group tham gia với vai trò đơn vị đồng tổ chức",
+   "Do Bộ Y tế phối hợp với Tổ chức Y tế Thế giới (WHO) tổ chức",
+   "Do BV Đại học Y Hà Nội chủ trì, phối hợp Hiệp hội Y tế từ xa Châu Á tổ chức",
+   "Bà Tạ Thị Vân Anh được bổ nhiệm Chủ tịch Hiệp hội Y tế từ xa châu Á",
+   "Bà Tạ Thị Vân Anh được bổ nhiệm Phó Chủ tịch Hiệp hội Y tế từ xa châu Á"
+  ],
+  "answers": [
+   0,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "ds-388",
+  "type": "multi",
+  "question": "Về việc One Mount được vinh danh Top 100 Nơi làm việc tốt nhất Việt Nam năm 2026, những thông tin nào là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "Kết quả khảo sát do Anphabe công bố ghi nhận One Mount năm thứ 6 liên tiếp (từ 2021) được vinh danh Top 100 Nơi làm việc tốt nhất Việt Nam, đồng thời giữ vững Top 10 ngành Công nghệ thông tin/Phần mềm & Ứng dụng/Thương mại điện tử.",
+  "options": [
+   "Theo khảo sát do Great Place to Work thực hiện",
+   "Theo khảo sát do Anphabe công bố",
+   "Liên tiếp góp mặt từ năm 2021, năm 2026 là năm thứ 6",
+   "Liên tiếp góp mặt từ năm 2019",
+   "Giữ vững Top 10 ngành Công nghệ thông tin/Phần mềm & Ứng dụng/TMĐT",
+   "Giữ vững Top 10 ngành Ngân hàng/Tài chính/Bảo hiểm"
+  ],
+  "answers": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-389",
+  "type": "multi",
+  "question": "Những thông tin nào sau đây về thương hiệu Cảng HKQT Gia Bình (GBIA) là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "GBIA được xác định là trọng tâm phát triển Trung tâm kinh tế hàng không thế hệ mới 2.0, mở ra khu vực Thương mại tự do (FTZ) 2.0; ba đường nét trong biểu trưng gợi dấu thanh của chữ Quốc ngữ; bà Nguyễn Thị Thanh Thủy – Phó Chủ tịch HĐQT Masterise Group – gửi thông điệp \"Một thương hiệu lớn không chỉ được nhìn thấy, mà phải được cảm nhận.\"",
+  "options": [
+   "GBIA là trọng tâm phát triển Trung tâm kinh tế hàng không 2.0, mở ra FTZ 2.0",
+   "GBIA là trọng tâm phát triển Thành phố sân bay thông minh 4.0",
+   "Ba đường nét trong biểu trưng gợi dấu thanh mềm mại của chữ Quốc ngữ",
+   "Ba đường nét trong biểu trưng gợi hoa văn trống đồng Đông Sơn",
+   "Thông điệp khép lại buổi công bố: \"Thương hiệu là lời hứa được giữ trọn.\"",
+   "Thông điệp khép lại buổi công bố: \"Một thương hiệu lớn không chỉ được nhìn thấy, mà phải được cảm nhận.\""
+  ],
+  "answers": [
+   0,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "ds-390",
+  "type": "multi",
+  "question": "Về cơ chế bình chọn dự án Đông Trao 2026 trên Techcombank OneU, những nhận định nào là ĐÚNG? (Chọn 3 đáp án đúng)",
+  "explanation": "Mỗi lượt bình chọn trên Techcombank OneU được quy đổi 10.000 VNĐ; mỗi CBNV nhận 02 voucher tương ứng 02 lượt bình chọn cho 02 dự án khác nhau; vào ngày livestream 12/12/2026, CBNV được mở thêm lượt bình chọn với đặc quyền đối ứng 1:1 từ Quỹ Chạm Yêu Thương.",
+  "options": [
+   "Mỗi lượt bình chọn quy đổi thành 10.000 VNĐ đóng góp cho dự án",
+   "Mỗi lượt bình chọn quy đổi thành 20.000 VNĐ đóng góp cho dự án",
+   "Mỗi CBNV nhận 02 voucher, tương ứng 02 lượt bình chọn cho 02 dự án khác nhau",
+   "Ngày livestream 12/12/2026, mỗi lượt bình chọn được quy đổi gấp ba",
+   "Ngày livestream 12/12/2026, mở thêm lượt bình chọn với ưu đãi đối ứng 1:1 từ Quỹ Chạm Yêu Thương"
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "ds-391",
+  "type": "match",
+  "question": "Ghép mỗi chương trình/hệ thống với thông điệp hoặc tên gọi tương ứng",
+  "explanation": "Theo các thông báo: The Inspirers Day 2026 mang thông điệp Grow Together - Rise Together; minigame mừng Top 100 tên Be Proud, Live Pride; thông điệp của MCM là Quản lý tập trung, Kiểm soát toàn diện, Vận hành hiệu quả; Đông Trao 2026 có chủ đề \"Mỗi miền đất, một miền thương\".",
+  "pairs": [
+   {
+    "left": "The Inspirers Day 2026",
+    "right": "Grow Together – Rise Together"
+   },
+   {
+    "left": "Minigame mừng One Mount 6 năm liên tiếp Top 100",
+    "right": "Be Proud, Live Pride"
+   },
+   {
+    "left": "Hệ thống Quản trị Xây dựng MCM",
+    "right": "Quản lý tập trung, Kiểm soát toàn diện, Vận hành hiệu quả"
+   },
+   {
+    "left": "Đông Trao 2026",
+    "right": "Mỗi miền đất, một miền thương"
+   }
+  ]
+ },
+ {
+  "id": "ds-392",
+  "type": "match",
+  "question": "Ghép mỗi tên viết tắt với tên đầy đủ tương ứng",
+  "explanation": "ACC là Autodesk Construction Cloud và MCM là Masterise Construction Management (Hệ thống Quản trị Xây dựng); AAM là Access & Authorization Management (phân quyền & ủy quyền tập trung); CLMS là Hệ thống Kiểm soát Vòng đời Hợp đồng; FDP là Nền tảng Dữ liệu Liên kết.",
+  "pairs": [
+   {
+    "left": "ACC",
+    "right": "Autodesk Construction Cloud"
+   },
+   {
+    "left": "MCM",
+    "right": "Masterise Construction Management"
+   },
+   {
+    "left": "AAM",
+    "right": "Access & Authorization Management"
+   },
+   {
+    "left": "CLMS",
+    "right": "Hệ thống Kiểm soát Vòng đời Hợp đồng"
+   },
+   {
+    "left": "FDP",
+    "right": "Nền tảng Dữ liệu Liên kết"
+   }
+  ]
+ },
+ {
+  "id": "ds-393",
+  "type": "match",
+  "question": "Ghép mỗi sự kiện với thời điểm diễn ra tương ứng",
+  "explanation": "One Mount tổ chức Mid-Year Town Hall ngày 4/7; ATS 2026 diễn ra ngày 16/10/2026 tại Fairmont Hanoi; Anphabe công bố kết quả khảo sát ngày 18/11; Đông Trao 2026 có livestream đặc biệt ngày 12/12/2026; Chặng 3 của The Inspirers Day 2026 diễn ra ngày 18/12.",
+  "pairs": [
+   {
+    "left": "Mid-Year Town Hall của One Mount",
+    "right": "Ngày 4/7"
+   },
+   {
+    "left": "Asia Telemedicine Summit 2026",
+    "right": "16/10/2026"
+   },
+   {
+    "left": "Anphabe công bố kết quả Top 100 Nơi làm việc tốt nhất",
+    "right": "18/11"
+   },
+   {
+    "left": "Livestream đặc biệt của Đông Trao 2026",
+    "right": "12/12/2026"
+   },
+   {
+    "left": "Chặng 3 – The Inspirers Day hệ sinh thái",
+    "right": "18/12"
+   }
+  ]
+ },
+ {
+  "id": "ds-394",
+  "type": "match",
+  "question": "Ghép mỗi chương trình/hoạt động với dự án hoặc địa điểm áp dụng tương ứng",
+  "explanation": "NSP lần đầu vận hành thực tế tại Ocean Park CT6; NSP × CLMS × MDM go-live 10/10/2026 bắt đầu từ phân khu Bloom - HSG; HomeCare 33 miền Bắc áp dụng cho Masteri Grand Coast – Ocean Park 2 – Ocean City; ATS 2026 diễn ra tại Fairmont Hanoi; đặc quyền Telemedicine dành cho CBNV HST tại Hà Nội có lịch khám định kỳ tại MEDIPLUS Tân Mai.",
+  "pairs": [
+   {
+    "left": "NSP vận hành thực tế lần đầu cho luồng mở bán",
+    "right": "Ocean Park CT6"
+   },
+   {
+    "left": "Bộ giải pháp NSP × CLMS × MDM go-live 10/10/2026",
+    "right": "Phân khu Bloom - Hanoi Seasons Garden (HSG)"
+   },
+   {
+    "left": "Chương trình HomeCare 33 miền Bắc",
+    "right": "Masteri Grand Coast – Ocean Park 2 – Ocean City"
+   },
+   {
+    "left": "Asia Telemedicine Summit 2026",
+    "right": "Fairmont Hanoi, Hà Nội"
+   },
+   {
+    "left": "Lịch khám định kỳ kèm đặc quyền Telemedicine IVIE",
+    "right": "MEDIPLUS Tân Mai"
+   }
+  ]
+ },
+ {
+  "id": "ds-395",
+  "type": "match",
+  "question": "Ghép mỗi nội dung với con số tương ứng",
+  "explanation": "Một bộ hồ sơ Chuyển tiền quốc tế có hơn 30 loại chứng từ đa cấu trúc; Giải tập thể Top 1 nhận 10.000.000 U-Point; ưu đãi Vietnam Airlines tối đa 10 vé/năm/CBNV; quà Góc nhỏ ươm mầm dành cho 25 Inspirers được cảm ơn nhiều nhất (và 25 CBNV may mắn).",
+  "pairs": [
+   {
+    "left": "Số loại chứng từ đa cấu trúc trong 1 bộ hồ sơ Chuyển tiền quốc tế",
+    "right": "Hơn 30 loại"
+   },
+   {
+    "left": "Giải tập thể Top 1 (Liên quân) minigame mừng Top 100",
+    "right": "10.000.000 U-Point"
+   },
+   {
+    "left": "Ưu đãi Vietnam Airlines tối đa cho mỗi CBNV",
+    "right": "10 vé/năm"
+   },
+   {
+    "left": "Số Inspirers được cảm ơn nhiều nhất nhận quà \"Góc nhỏ ươm mầm\"",
+    "right": "25 người"
+   }
+  ]
+ },
+ {
+  "id": "ds-396",
+  "type": "match",
+  "question": "Ghép mỗi bước trong quy trình \"Dùng FDP trong 3 bước\" với nội dung tương ứng",
+  "explanation": "Theo thông báo, 3 bước dùng FDP là: (1) Đăng nhập một cửa, khai báo mục đích; (2) Tìm và hiểu dữ liệu trong danh mục chung; (3) Truy vấn ngay, dữ liệu vẫn ở nguồn.",
+  "pairs": [
+   {
+    "left": "Bước 1",
+    "right": "Đăng nhập một cửa, khai báo mục đích"
+   },
+   {
+    "left": "Bước 2",
+    "right": "Tìm và hiểu dữ liệu trong danh mục chung"
+   },
+   {
+    "left": "Bước 3",
+    "right": "Truy vấn ngay, dữ liệu vẫn ở nguồn"
+   }
+  ]
  }
 ]
