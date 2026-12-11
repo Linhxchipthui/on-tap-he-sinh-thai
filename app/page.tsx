@@ -18,13 +18,13 @@ type View = "start" | "quiz" | "result" | "manage" | "leaderboard";
 function toQuestion(q: AttemptQuestion): Question {
   switch (q.type) {
     case "single":
-      return { id: q.sourceId, type: "single", question: q.question, explanation: q.explanation, options: q.options, answer: q.answer };
+      return { id: q.sourceId, type: "single", question: q.question, explanation: q.explanation, topics: q.topics, options: q.options, answer: q.answer };
     case "multi":
-      return { id: q.sourceId, type: "multi", question: q.question, explanation: q.explanation, options: q.options, answers: q.answers };
+      return { id: q.sourceId, type: "multi", question: q.question, explanation: q.explanation, topics: q.topics, options: q.options, answers: q.answers };
     case "match":
-      return { id: q.sourceId, type: "match", question: q.question, explanation: q.explanation, pairs: q.pairs };
+      return { id: q.sourceId, type: "match", question: q.question, explanation: q.explanation, topics: q.topics, pairs: q.pairs };
     case "group":
-      return { id: q.sourceId, type: "group", question: q.question, explanation: q.explanation, groups: q.groups };
+      return { id: q.sourceId, type: "group", question: q.question, explanation: q.explanation, topics: q.topics, groups: q.groups };
   }
 }
 
@@ -85,6 +85,7 @@ export default function Home() {
       total: sc.total,
       durationMs: finishedAt - final.startedAt,
       results: sc.marks,
+      topics: final.settings.topics,
       at: Date.now(),
     };
     store.addHistory(entry);

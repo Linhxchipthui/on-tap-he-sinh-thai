@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { DEFAULT_DURATION_MIN, DEFAULT_QUESTION_COUNT, DEFAULT_TOPIC } from "@/lib/questions";
-import { TYPE_LABELS, type HistoryEntry, type Question, type QuestionType, type QuizMode, type QuizSession, type QuizSettings } from "@/lib/types";
+import { countByTopic, filterByTopics } from "@/lib/topics";
+import { TOPIC_LABELS, TOPICS, TYPE_LABELS, type Topic, type HistoryEntry, type Question, type QuestionType, type QuizMode, type QuizSession, type QuizSettings } from "@/lib/types";
 import { cn, formatDuration } from "@/lib/utils";
 
 interface Props {
@@ -27,6 +28,13 @@ export default function StartScreen(p: Props) {
   const [mode, setMode] = useState<QuizMode>("practice");
   const [duration, setDuration] = useState(DEFAULT_DURATION_MIN);
   const [count, setCount] = useState(DEFAULT_QUESTION_COUNT);
+  const [topics, setTopics] = useState<Topic[]>([]);
+  const topicCounts = useMemo(() => countByTopic(p.questions), [p.questions]);
+  const toggleTopic = (t: Topic) => setTopics((cur) => (cur.includes(t) ? cur.filter((x) => x !== t) : TOPICS.filter((x) => x === t || cur.includes(x))));
+  const pickRandomTopic = () => {
+    const pool = (["TCB", "OM", "MAG"] as Topic[]).filter((t) => topicCounts[t] > 0);
+    if (pool.length) setTopics([pool[Math.floor(Math.random() * pool.length)]]);
+  };
   const [shuffleQ, setShuffleQ] = useState(true);
   const [shuffleO, setShuffleO] = useState(true);
   const [touched, setTouched] = useState(false);
@@ -39,7 +47,8 @@ export default function StartScreen(p: Props) {
 
   const nameError = touched && !name.trim() ? "Vui lòng nhập tên của bạn." : "";
   const canStart = p.questions.length > 0;
-  const total = p.questions.length;
+  const total = useMemo(() => filterByTopics(p.questions, topics).length, [p.questions, topics]);
+  const topicSummary = topics.length ? topics.map((t) => t).join(" + ") : "Tất cả chủ đề";
   const perRound = Math.min(total, Math.max(1, Math.round(count) || DEFAULT_QUESTION_COUNT));
   const best = useMemo(() => {
     const sorted = p.history
@@ -57,6 +66,7 @@ export default function StartScreen(p: Props) {
       mode,
       durationMin: Math.min(300, Math.max(1, Math.round(duration) || DEFAULT_DURATION_MIN)),
       questionCount: perRound,
+      topics: topics.length ? topics : undefined,
       shuffleQuestions: shuffleQ,
       shuffleOptions: shuffleO,
     });
@@ -79,6 +89,7 @@ export default function StartScreen(p: Props) {
                 </span>
               ))}
             <span className="rounded-full bg-white/15 px-3 py-1.5 ring-1 ring-white/30">📝 {perRound} câu/lượt · ⏱ {duration} phút</span>
+            <span className="rounded-full bg-white/15 px-3 py-1.5 ring-1 ring-white/30">🏷 {topicSummary}</span>
           </div>
         </div>
 
@@ -124,6 +135,30 @@ export default function StartScreen(p: Props) {
                 </label>
               ))}
             </div>
+          </fieldset>
+
+          <fieldset>
+            <legend className="label">Chủ đề câu hỏi</legend>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => setTopics([])}
+                className={cn("topic-chip", topics.length === 0 ? "topic-chip-on" : "topic-chip-off")}
+              >
+                🎲 Ngẫu nhiên tất cả <span className="opacity-70">({p.questions.length})</span>
+              </button>
+              {TOPICS.filter((t) => topicCounts[t] > 0).map((t) => (
+                <button key={t} type="button" aria-pressed={topics.includes(t)} onClick={() => toggleTopic(t)} className={cn("topic-chip", topics.includes(t) ? "topic-chip-on" : "topic-chip-off")}>
+                  {t !== "HST" && <b>{t}</b>} {TOPIC_LABELS[t]} <span className="opacity-70">({topicCounts[t]})</span>
+                </button>
+              ))}
+              <button type="button" onClick={pickRandomTopic} className="topic-chip border-dashed border-slate-300 text-slate-600 hover:border-brand-400 hover:text-brand-700 dark:border-slate-600 dark:text-slate-300">
+                🎯 Bốc thăm 1 công ty
+              </button>
+            </div>
+            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">
+              Chọn một hoặc nhiều công ty (TCB, OM, MAG), hoặc để “Ngẫu nhiên tất cả” để trộn câu hỏi mọi chủ đề. Câu hỏi được bốc ngẫu nhiên trong phạm vi đã chọn ({total} câu).
+            </p>
           </fieldset>
 
           <div className="grid gap-4 sm:grid-cols-[170px_170px_1fr] sm:items-end">

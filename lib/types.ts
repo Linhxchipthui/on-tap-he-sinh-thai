@@ -11,10 +11,22 @@ export const TYPE_LABELS: Record<QuestionType, string> = {
   group: "Phân nhóm",
 };
 
+/** Chủ đề theo công ty trong Hệ sinh thái. */
+export type Topic = "TCB" | "OM" | "MAG" | "HST";
+export const TOPICS: Topic[] = ["TCB", "OM", "MAG", "HST"];
+export const TOPIC_LABELS: Record<Topic, string> = {
+  TCB: "Techcombank",
+  OM: "One Mount",
+  MAG: "Masterise",
+  HST: "Chung (Hệ sinh thái)",
+};
+
 interface BaseQuestion {
   id: string;
   question: string;
   explanation: string;
+  /** Chủ đề gán thủ công; bỏ trống thì tự nhận diện theo từ khóa. */
+  topics?: Topic[];
 }
 
 /** Trắc nghiệm một đáp án đúng. `answer` là chỉ số đáp án đúng. */
@@ -82,6 +94,8 @@ export interface QuizSettings {
   durationMin: number;
   /** Số câu mỗi lượt; bỏ trống = làm tất cả. */
   questionCount?: number;
+  /** Chỉ lấy câu hỏi thuộc các chủ đề này; bỏ trống = tất cả (ngẫu nhiên). */
+  topics?: Topic[];
   shuffleQuestions: boolean;
   shuffleOptions: boolean;
 }
@@ -114,4 +128,6 @@ export interface HistoryEntry {
   durationMs: number;
   results: ResultMark[];
   at: number;
+  /** Chủ đề đã chọn khi làm bài (bỏ trống = tất cả). */
+  topics?: Topic[];
 }

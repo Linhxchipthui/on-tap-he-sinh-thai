@@ -97,7 +97,7 @@ export default function Leaderboard({ history, highlightId, onBack, onClear }: P
                       <td className="px-3 py-3.5">
                         <p className="font-bold">{r.name}</p>
                         <p className="text-xs text-slate-500 dark:text-slate-400">
-                          {r.mode === "exam" ? "Thi thử" : "Ôn luyện"} · {new Date(r.at).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" })}
+                          {r.mode === "exam" ? "Thi thử" : "Ôn luyện"} · {r.topics?.length ? r.topics.join("+") : "Tất cả"} · {new Date(r.at).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" })}
                         </p>
                       </td>
                       <td className="px-3 py-3.5">

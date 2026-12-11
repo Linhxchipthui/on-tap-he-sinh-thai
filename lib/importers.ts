@@ -57,7 +57,7 @@ export function parseJsonQuestions(text: string): ImportResult {
     const n = idx + 1;
     if (!raw || typeof raw !== "object") return void errors.push(`Mục ${n}: không phải object.`);
     const o = raw as Record<string, unknown>;
-    const base = { id: uid(), question: o.question ?? o.q, explanation: o.explanation ?? o.explain ?? "" };
+    const base = { id: uid(), question: o.question ?? o.q, explanation: o.explanation ?? o.explain ?? "", topics: o.topics ?? o.topic ?? o.company };
 
     let type = typeof o.type === "string" ? o.type.trim().toLowerCase() : "";
     if (!type) {
@@ -203,15 +203,16 @@ export function parseTextQuestions(text: string): ImportResult {
 /** Xuất ra JSON dễ đọc (đáp án dạng chữ cái). */
 export function exportQuestions(qs: Question[]) {
   return qs.map((q) => {
+    const tp = q.topics && q.topics.length ? { topics: q.topics } : {};
     switch (q.type) {
       case "single":
-        return { question: q.question, options: q.options, answer: LETTERS[q.answer], explanation: q.explanation };
+        return { question: q.question, options: q.options, answer: LETTERS[q.answer], explanation: q.explanation, ...tp };
       case "multi":
-        return { type: "multi", question: q.question, options: q.options, answers: q.answers.map((a) => LETTERS[a]), explanation: q.explanation };
+        return { type: "multi", question: q.question, options: q.options, answers: q.answers.map((a) => LETTERS[a]), explanation: q.explanation, ...tp };
       case "match":
-        return { type: "match", question: q.question, pairs: q.pairs, explanation: q.explanation };
+        return { type: "match", question: q.question, pairs: q.pairs, explanation: q.explanation, ...tp };
       case "group":
-        return { type: "group", question: q.question, groups: q.groups, explanation: q.explanation };
+        return { type: "group", question: q.question, groups: q.groups, explanation: q.explanation, ...tp };
     }
   });
 }

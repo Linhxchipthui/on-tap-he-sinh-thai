@@ -8,6 +8,7 @@ import {
   type QuizSettings,
   type ResultMark,
 } from "./types";
+import { filterByTopics, parseTopics } from "./topics";
 import { shuffle, uid } from "./utils";
 
 const str = (v: unknown) => (typeof v === "string" ? v.trim() : typeof v === "number" ? String(v) : "");
@@ -25,6 +26,8 @@ export function normalizeQuestion(raw: unknown): { q: Question } | { error: stri
   const explanation = str(o.explanation);
   if (!question) return { error: "thiếu nội dung câu hỏi" };
   const type = str(o.type) || "single";
+  const topics = parseTopics(o.topics ?? o.topic ?? o.company);
+  const base = { id, question, explanation, ...(topics.length ? { topics } : {}) };
 
   if (type === "single" || type === "multi") {
     const options = Array.isArray(o.options) ? o.options.map(str) : [];
@@ -34,11 +37,11 @@ export function normalizeQuestion(raw: unknown): { q: Question } | { error: stri
     const inRange = (n: unknown): n is number => typeof n === "number" && Number.isInteger(n) && n >= 0 && n < options.length;
     if (type === "single") {
       if (!inRange(o.answer)) return { error: "đáp án đúng không hợp lệ" };
-      return { q: { id, type, question, explanation, options, answer: o.answer } };
+      return { q: { ...base, type, options, answer: o.answer } };
     }
     const answers = Array.isArray(o.answers) ? Array.from(new Set(o.answers)).filter(inRange).sort((a, b) => a - b) : [];
     if (answers.length < 1) return { error: "cần ít nhất 1 đáp án đúng" };
-    return { q: { id, type, question, explanation, options, answers } };
+    return { q: { ...base, type, options, answers } };
   }
 
   if (type === "match") {
@@ -48,7 +51,7 @@ export function normalizeQuestion(raw: unknown): { q: Question } | { error: stri
     if (pairs.length < 2 || pairs.length > MAX_OPTIONS) return { error: `cần 2–${MAX_OPTIONS} cặp ghép` };
     if (pairs.some((p) => !p.left || !p.right)) return { error: "có cặp ghép để trống" };
     if (hasDupes(pairs.map((p) => p.left)) || hasDupes(pairs.map((p) => p.right))) return { error: "các vế ghép không được trùng nhau" };
-    return { q: { id, type, question, explanation, pairs } };
+    return { q: { ...base, type, pairs } };
   }
 
   if (type === "group") {
@@ -63,7 +66,7 @@ export function normalizeQuestion(raw: unknown): { q: Question } | { error: stri
     const all = groups.flatMap((g) => g.items);
     if (all.length > 12) return { error: "tối đa 12 mục" };
     if (hasDupes(all) || hasDupes(groups.map((g) => g.name))) return { error: "tên nhóm/mục không được trùng nhau" };
-    return { q: { id, type, question, explanation, groups } };
+    return { q: { ...base, type, groups } };
   }
 
   return { error: `loại câu hỏi không hỗ trợ: ${type}` };
@@ -125,7 +128,9 @@ export function emptyAnswer(q: AttemptQuestion): Answer {
   }
 }
 
-export function createSession(bank: Question[], settings: QuizSettings): QuizSession {
+export function createSession(fullBank: Question[], settings: QuizSettings): QuizSession {
+  const filtered = filterByTopics(fullBank, settings.topics);
+  const bank = filtered.length ? filtered : fullBank;
   const n = settings.questionCount && settings.questionCount > 0 ? Math.min(settings.questionCount, bank.length) : bank.length;
   let ordered: Question[];
   if (n < bank.length) {

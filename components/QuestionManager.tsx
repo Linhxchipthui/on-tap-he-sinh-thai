@@ -5,7 +5,8 @@ import Modal from "./Modal";
 import { JSON_TEMPLATE, TEXT_TEMPLATE, exportQuestions, parseJsonQuestions, parseTextQuestions, type ImportResult } from "@/lib/importers";
 import { SAMPLE_QUESTIONS } from "@/lib/questions";
 import { normalizeQuestion } from "@/lib/quiz";
-import { LETTERS, MAX_OPTIONS, MIN_OPTIONS, TYPE_LABELS, type MatchPair, type Question, type QuestionType } from "@/lib/types";
+import { countByTopic, topicsOf } from "@/lib/topics";
+import { LETTERS, MAX_OPTIONS, MIN_OPTIONS, TOPIC_LABELS, TOPICS, TYPE_LABELS, type MatchPair, type Question, type QuestionType, type Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 interface Props {
@@ -23,6 +24,8 @@ interface Draft {
   correct: number[];
   pairs: MatchPair[];
   groups: { name: string; itemsText: string }[];
+  /** Chủ đề gán thủ công; rỗng = tự nhận diện. */
+  topics: Topic[];
 }
 
 const emptyDraft = (type: QuestionType = "single"): Draft => ({
@@ -41,6 +44,7 @@ const emptyDraft = (type: QuestionType = "single"): Draft => ({
     { name: "", itemsText: "" },
     { name: "", itemsText: "" },
   ],
+  topics: [],
 });
 
 function toDraft(q: Question): Draft {
@@ -48,6 +52,7 @@ function toDraft(q: Question): Draft {
   d.id = q.id;
   d.question = q.question;
   d.explanation = q.explanation;
+  d.topics = q.topics ? [...q.topics] : [];
   if (q.type === "single") {
     d.options = [...q.options];
     d.correct = [q.answer];
@@ -60,7 +65,7 @@ function toDraft(q: Question): Draft {
 }
 
 function fromDraft(d: Draft) {
-  const base = { id: d.id ?? undefined, type: d.type, question: d.question, explanation: d.explanation };
+  const base = { id: d.id ?? undefined, type: d.type, question: d.question, explanation: d.explanation, topics: d.topics };
   if (d.type === "single") return normalizeQuestion({ ...base, options: d.options, answer: d.correct[0] });
   if (d.type === "multi") return normalizeQuestion({ ...base, options: d.options, answers: d.correct });
   if (d.type === "match") return normalizeQuestion({ ...base, pairs: d.pairs });
@@ -75,6 +80,8 @@ type Confirm = { title: string; message: string; action: () => void; danger?: bo
 export default function QuestionManager({ questions, onChange, onBack }: Props) {
   const [search, setSearch] = useState("");
   const [typeFilter, setTypeFilter] = useState<QuestionType | "all">("all");
+  const [topicFilter, setTopicFilter] = useState<Topic | "all">("all");
+  const topicCounts = useMemo(() => countByTopic(questions), [questions]);
   const [draft, setDraft] = useState<Draft | null>(null);
   const [draftError, setDraftError] = useState("");
   const [importOpen, setImportOpen] = useState(false);
@@ -97,8 +104,9 @@ export default function QuestionManager({ questions, onChange, onBack }: Props) 
     return questions
       .map((q, i) => ({ q, i }))
       .filter(({ q }) => typeFilter === "all" || q.type === typeFilter)
+      .filter(({ q }) => topicFilter === "all" || topicsOf(q).includes(topicFilter))
       .filter(({ q }) => !t || JSON.stringify(q).toLowerCase().includes(t));
-  }, [questions, search, typeFilter]);
+  }, [questions, search, typeFilter, topicFilter]);
 
   const saveDraft = () => {
     if (!draft) return;
@@ -182,6 +190,21 @@ export default function QuestionManager({ questions, onChange, onBack }: Props) 
             </button>
           ))}
         </div>
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-sm font-semibold text-slate-500 dark:text-slate-400">Chủ đề:</span>
+          {(["all", ...TOPICS] as const).map((t) => (
+            <button
+              key={t}
+              onClick={() => setTopicFilter(t)}
+              className={cn(
+                "rounded-full px-3.5 py-1.5 text-sm font-semibold transition",
+                topicFilter === t ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300",
+              )}
+            >
+              {t === "all" ? "Tất cả" : `${t === "HST" ? "Chung" : t} (${topicCounts[t]})`}
+            </button>
+          ))}
+        </div>
       </div>
 
       {filtered.length === 0 ? (
@@ -195,7 +218,18 @@ export default function QuestionManager({ questions, onChange, onBack }: Props) 
               <div className="flex items-start gap-3">
                 <span className="mt-0.5 flex h-8 min-w-[2rem] items-center justify-center rounded-lg bg-brand-600 px-1.5 text-sm font-bold text-white">{i + 1}</span>
                 <div className="min-w-0 flex-1">
-                  <span className="mb-1 inline-block rounded-md bg-navy-600/10 px-2 py-0.5 text-xs font-semibold text-navy-700 dark:text-navy-200">{TYPE_LABELS[q.type]}</span>
+                  <div className="mb-1 flex flex-wrap gap-1">
+                    <span className="inline-block rounded-md bg-navy-600/10 px-2 py-0.5 text-xs font-semibold text-navy-700 dark:text-navy-200">{TYPE_LABELS[q.type]}</span>
+                    {topicsOf(q).map((tp) => (
+                      <span
+                        key={tp}
+                        title={q.topics?.length ? "Chủ đề gán thủ công" : "Chủ đề tự nhận diện"}
+                        className="inline-block rounded-md bg-brand-600/10 px-2 py-0.5 text-xs font-semibold text-brand-700 dark:text-brand-300"
+                      >
+                        {tp === "HST" ? "Chung" : tp}
+                      </span>
+                    ))}
+                  </div>
                   <p className="font-semibold leading-relaxed">{q.question}</p>
                   <Summary q={q} />
                   {q.explanation && <p className="mt-2 line-clamp-2 text-sm text-slate-500 dark:text-slate-400">💡 {q.explanation}</p>}
@@ -485,6 +519,25 @@ function Editor({ draft, setDraft, error }: { draft: Draft; setDraft: (d: Draft)
         <label className="label" htmlFor="q-exp">Giải thích đáp án đúng</label>
         <textarea id="q-exp" rows={3} className="input" value={draft.explanation} onChange={(e) => set({ explanation: e.target.value })} />
       </div>
+      <div>
+        <p className="label">Chủ đề (bỏ trống = tự nhận diện theo nội dung)</p>
+        <div className="flex flex-wrap gap-2">
+          {TOPICS.map((tp) => {
+            const on = draft.topics.includes(tp);
+            return (
+              <button
+                key={tp}
+                type="button"
+                aria-pressed={on}
+                onClick={() => set({ topics: on ? draft.topics.filter((x) => x !== tp) : TOPICS.filter((x) => x === tp || draft.topics.includes(x)) })}
+                className={cn("topic-chip !px-3 !py-1.5", on ? "topic-chip-on" : "topic-chip-off")}
+              >
+                {tp !== "HST" && <b>{tp}</b>} {TOPIC_LABELS[tp]}
+              </button>
+            );
+          })}
+        </div>
+      </div>
       {error && <p className="font-medium text-rose-600 dark:text-rose-400">{error}</p>}
     </div>
   );
@@ -593,7 +646,7 @@ function ImportModal({ open, onClose, onImport }: { open: boolean; onClose: () =
             </>
           ) : (
             <>
-              Mảng câu hỏi. Mỗi câu có <code>question</code>, <code>explanation</code> và tùy loại: <code>options</code> + <code>answer</code> (một đáp án) · <code>&quot;type&quot;: &quot;multi&quot;</code> + <code>answers</code> · <code>&quot;type&quot;: &quot;match&quot;</code> + <code>pairs</code> · <code>&quot;type&quot;: &quot;group&quot;</code> + <code>groups</code>. Bấm “Chèn mẫu” để xem ví dụ.
+              Mảng câu hỏi. Mỗi câu có <code>question</code>, <code>explanation</code> và tùy loại: <code>options</code> + <code>answer</code> (một đáp án) · <code>&quot;type&quot;: &quot;multi&quot;</code> + <code>answers</code> · <code>&quot;type&quot;: &quot;match&quot;</code> + <code>pairs</code> · <code>&quot;type&quot;: &quot;group&quot;</code> + <code>groups</code>. Tùy chọn <code>&quot;topics&quot;: [&quot;TCB&quot;, &quot;OM&quot;, &quot;MAG&quot;]</code> để gán chủ đề (bỏ trống thì app tự nhận diện). Bấm “Chèn mẫu” để xem ví dụ.
             </>
           )}
         </p>
